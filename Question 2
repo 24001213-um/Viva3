@@ -25,8 +25,8 @@ public class MagicItemTest {
         System.out.println("Item 2 Price: " + item2.getMagicPrice());
         
         MagicItem item3 = new MagicItem("Flying Boot", 100.0);
-        System.out.println("\nItem 3 Name: " + item2.getName());
-        System.out.println("Item 3 Price: " + item2.getMagicPrice());
+        System.out.println("\nItem 3 Name: " + item3.getName());
+        System.out.println("Item 3 Price: " + item3.getMagicPrice());
         
         
         // 2. Call setMagicPrice() with valid price
